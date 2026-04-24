@@ -1,0 +1,24 @@
+{
+  "name": "@mazhu/timetrack",
+  "version": "1.0.0",
+  "description": "A simple time tracking CLI tool",
+  "main": "src/index.js",
+  "bin": {
+    "timetrack": "src/index.js"
+  },
+  "scripts": {
+    "test": "node src/index.js --help"
+  },
+  "keywords": [
+    "time",
+    "tracking",
+    "cli",
+    "timer",
+    "productivity"
+  ],
+  "author": "mazhu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
